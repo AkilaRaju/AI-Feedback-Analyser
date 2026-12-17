@@ -22,7 +22,7 @@ The app uses Streamlit, Transformers, pandas, and PyTorch.
 Replace `<repository-url>` with the Git URL for this project:
 
 ```powershell
-git clone <repository-url>
+git clone https://github.com/AkilaRaju/AI-Feedback-Analyser.git
 cd <repository-folder>
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install --upgrade pip
