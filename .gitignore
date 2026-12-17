@@ -1,13 +1,20 @@
-
-# Python environment
-env/
-venv/
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
 
 # Environment variables and secrets
 .env
 .env.*
+!.env.example
+.streamlit/secrets.toml
+.streamlit/credentials.toml
 
 # Jupyter
 .ipynb_checkpoints/
@@ -15,12 +22,15 @@ __pycache__/
 # IDE
 .vscode/
 
-# Model files (if not uploading)
+# Local datasets and model weights
+datasets/
 *.pt
 *.pth
+*.safetensors
+pytorch_model*.bin
 
-# Dataset (if not uploading)
-datasets/
-
-# Logs
+# Logs and tool caches
 *.log
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
